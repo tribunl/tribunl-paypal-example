@@ -1,0 +1,1 @@
+{"name":"tribunl-paypal-pay-on-complete-example","version":"0.1.0","private":true,"type":"module","description":"Pay on Complete example: PayPal authorization captured only on a final signed Tribunl complete verdict, voided on reject.","license":"MIT","engines":{"node":">=18"},"scripts":{"test":"node --test test/example.test.mjs"},"dependencies":{"@tribunl/sdk":"^0.4.0"}}
