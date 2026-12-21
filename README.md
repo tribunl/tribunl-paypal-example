@@ -146,4 +146,8 @@ never captures or voids; only the verdict path does.
 npm test
 ```
 
-Mock judge, mock PayPal. No account, no spend, no signing.
+Mock judge, mock PayPal. No account, no spend, no signing. The test suite has 9 tests in `test/example.test.mjs`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
